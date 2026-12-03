@@ -5,6 +5,10 @@ All code is dual-licensed under the Unlicense (public domain) and the MIT Licens
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/itsalxl)
 
+### Repository Migration
+
+This repository will no longer be updated. The up-to-date fork can be found on [Codeberg](https://codeberg.org/alxl/darktide-mods).
+
 ## AfterGrenade aka AfterBlitz
 Choose what your character equips after throwing a grenade.
 
